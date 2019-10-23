@@ -23,13 +23,15 @@ Esta wiki se utilizara como guía para los principales comandos de git.
 1. git branch "nombre" (crear la rama)
 2. git checkout "nombre" (cambiarte la rama)
 3. git merge "ramaactualizada" "rama que quieres actualizar" (actualiza los commits de una rama a otra)
+4. git branch -d "nombre de la rama" (borras la rama)
 ### Comandos de borrar git
 * git reset (volver a un commit anterior)
 * git reset --soft (vuelves a la version sin borrar ficheros)
 * git reset --mixed (es lo mismo que el soft pero tendrias que volver a añadir el add para el commit)
 * git reset --hard (borra los ficheros que no esten el commit)
 ### Otros comandos
-* nano .gitignored (este archivo ignora los archivos al hacer tendras que crear un archivo con la extension .gitignore) 
+* nano .gitignored (este archivo ignora los archivos al hacer tendras que crear un archivo con la extension .gitignore)
+* git rm "fichero" (borra el archivo) 
  
 
 
