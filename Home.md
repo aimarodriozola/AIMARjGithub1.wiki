@@ -14,6 +14,23 @@ Esta wiki se utilizara como guía para los principales comandos de git.
 * nano (crea un archivo si al instalar git as dicho que utilize este gestor de archivos)
 * cd (sirve para moverte cd .. vuelves a la carpeta anterior)
 * ls (ves que ficheros hay en esa carpeta si añades -la también ves los ficheros ocultos)
+### git y git hub
+1. git remote add origin "link" (hacer una conexión remota)
+2. git pull origin master (copiar lo que hay en origin (remotanmente)
+3. git push orgin master (subir los archivos)
+4. git clone "link" (clona los archivos)
+### ramas
+1. git branch "nombre" (crear la rama)
+2. git checkout "nombre" (cambiarte la rama)
+3. git merge "ramaactualizada" "rama que quieres actualizar" (actualiza los commits de una rama a otra)
+###  comandos de borrar git
+* git reset (volver a un commit anterior)
+* git reset --soft (vuelves a la version sin borrar ficheros)
+* git reset --mixed (es lo mismo que el soft pero tendrias que volver a añadir el add para el commit)
+* git reset --hard (borra los ficheros que no esten el commit)
+### otros comandos
+* nano .gitignored (este archivo ignora los archivos al hacer tendras que crear un archivo con la extension .gitignore) 
+ 
 
 
   
