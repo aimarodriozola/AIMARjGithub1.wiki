@@ -31,7 +31,7 @@ Esta wiki se utilizara como guía para los principales comandos de git.
 * git reset --mixed (es lo mismo que el soft pero tendrias que volver a añadir el add para el commit)
 * git reset --hard (borra los ficheros que no esten el commit)
 ### Otros comandos
-* nano .gitignored (este archivo ignora los archivos al hacer tendras que crear un archivo con la extension .gitignore)
+* nano .gitignore (este archivo ignora los archivos al hacer tendras que crear un archivo con la extension .gitignore)
 * git rm "fichero" (borra el archivo) 
 * git config --global user.mail"email" poner el correo
 * git config --global user.name "nombre" poner el nombre
